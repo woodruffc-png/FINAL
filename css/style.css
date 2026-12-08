@@ -154,25 +154,49 @@ a:focus-visible {
 
 .brand-art {
   position: absolute;
-  top: -2.89%;
-  left: 12%;
+  top: 7.225%;
+  left: 31.4%;
   display: block;
-  width: 78.2%;
-  height: 107.5%;
+  width: 37.2%;
+  height: 31.07%;
   object-fit: cover;
 }
 
-.established {
+.store-hours {
   position: absolute;
-  top: 18.2%;
-  left: 27.9%;
-  width: 5.4%;
-  margin: 0;
+  top: 38.3%;
+  left: 17.2%;
+  width: 66.4%;
+  height: 54.34%;
+  padding: 2.1528cqw 3.125cqw 2.4306cqw;
+  border-radius: 2.4306cqw;
+  background: #dfb153;
   color: #4d0e2c;
-  font-size: 0.972cqw;
-  line-height: 1.05;
+}
+
+.store-hours h2 {
+  margin: 0 0 1.25cqw;
+  font-size: 2.2222cqw;
+  font-weight: 400;
+  line-height: 1;
   text-align: center;
-  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+.store-hours-list {
+  display: grid;
+  grid-template-columns: 5.9028cqw 1fr;
+  gap: 1.3889cqw 1.9444cqw;
+  margin: 0;
+  font-size: 1.3889cqw;
+  letter-spacing: 0.0417cqw;
+  line-height: 1.3889cqw;
+}
+
+.store-hours-list dt,
+.store-hours-list dd {
+  margin: 0;
+  white-space: nowrap;
 }
 
 .features {
@@ -336,25 +360,48 @@ a:focus-visible {
     top: auto;
     left: auto;
     order: 1;
+    display: flex;
     width: 100%;
-    height: 230px;
+    height: auto;
     flex: none;
+    flex-direction: column;
+    align-items: center;
+    padding: 14px 16px 22px;
     border-radius: 22px 22px 0 0;
   }
 
   .brand-art {
-    top: -5%;
-    left: 15%;
-    width: 70%;
-    height: 110%;
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 150px;
+    height: 174px;
+    flex: none;
+    margin: 0 auto 14px;
     object-fit: contain;
   }
 
-  .established {
-    top: 20%;
-    left: 38.5%;
-    width: 8%;
-    font-size: 12px;
+  .store-hours {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: min(332px, 100%);
+    height: auto;
+    padding: clamp(16px, 5.64vw, 22px) clamp(16px, 5.128vw, 20px) clamp(18px, 6.154vw, 24px);
+    border-radius: clamp(18px, 6.154vw, 24px);
+  }
+
+  .store-hours h2 {
+    margin-bottom: clamp(10px, 3.59vw, 14px);
+    font-size: clamp(22px, 7.18vw, 28px);
+  }
+
+  .store-hours-list {
+    grid-template-columns: minmax(76px, 0.8fr) minmax(0, 1.2fr);
+    gap: clamp(7px, 2.56vw, 10px) clamp(8px, 3.08vw, 12px);
+    font-size: clamp(14px, 4.1vw, 16px);
+    letter-spacing: clamp(0px, 0.0513vw, 0.2px);
+    line-height: clamp(18px, 5.128vw, 20px);
   }
 
   .features {
