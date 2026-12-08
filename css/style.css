@@ -272,6 +272,14 @@ a:focus-visible {
     font-size: 16px;
   }
 
+  .site-nav a {
+    display: flex;
+    min-width: 44px;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+  }
+
   .brand-link {
     position: static;
     width: 46px;
@@ -282,10 +290,14 @@ a:focus-visible {
 
   .cart-link {
     position: static;
-    width: 24px;
-    height: 24px;
+    width: 44px;
+    height: 44px;
     justify-self: end;
     align-self: center;
+  }
+
+  .cart-link img {
+    width: 24px;
   }
 
   .cart-count {

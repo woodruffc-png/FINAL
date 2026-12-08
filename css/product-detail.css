@@ -331,9 +331,9 @@
     position: relative;
     top: auto;
     left: auto;
-    width: 84px;
-    height: 28px;
-    grid-template-columns: 25px 1fr 25px;
+    width: 124px;
+    height: 44px;
+    grid-template-columns: 44px minmax(0, 1fr) 44px;
     border-radius: 6px;
   }
 

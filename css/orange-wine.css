@@ -46,6 +46,7 @@
   }
 
   .orange-wine-stage .product-grid {
+    top: auto;
     grid-auto-rows: 300px;
   }
 

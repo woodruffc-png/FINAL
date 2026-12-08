@@ -404,7 +404,7 @@
 
   .cart-item-prosecco {
     margin-top: 0;
-    margin-left: 0;
+    margin-left: 18px;
   }
 
   .cart-item-image,
@@ -438,11 +438,11 @@
 
   .quantity-control {
     position: static;
-    width: 84px;
-    height: 28px;
+    width: 124px;
+    height: 44px;
     grid-column: 2;
     grid-row: 3;
-    grid-template-columns: 25px minmax(0, 1fr) 25px;
+    grid-template-columns: 44px minmax(0, 1fr) 44px;
     margin-top: 10px;
     border-width: 1px;
     border-radius: 6px;
@@ -450,7 +450,7 @@
 
   .quantity-control button,
   .quantity-value {
-    height: 28px;
+    height: 44px;
     font-size: 18px;
   }
 

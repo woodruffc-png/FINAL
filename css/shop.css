@@ -353,8 +353,8 @@
 
   .shop-stage .cart-link {
     position: relative;
-    width: 24px;
-    height: 24px;
+    width: 44px;
+    height: 44px;
     justify-self: end;
     align-self: center;
   }
@@ -400,6 +400,9 @@
   }
 
   .category-filter {
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
     font-size: 16px;
     line-height: 1.3;
   }
@@ -466,8 +469,8 @@
   .add-button {
     top: 180px;
     right: 5px;
-    width: 30px;
-    height: 30px;
+    width: 44px;
+    height: 44px;
   }
 
   .add-button span {
