@@ -10,6 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/shop.css">
+  <script src="js/cart-store.js" defer></script>
 </head>
 <body>
   <main class="stage shop-stage">
@@ -36,13 +37,13 @@
       <p class="shop-prompt">I’m Looking For...</p>
       <div class="category-filters" role="group" aria-label="Filter wines by category">
         <div class="category-row">
-          <a class="category-filter" href="red-wine.html" data-filter="red">Red Wine</a>
-          <a class="category-filter" href="white-wine.html" data-filter="white">White Wine</a>
-          <a class="category-filter" href="rose-wine.html" data-filter="rose">Rosé Wine</a>
+          <a class="category-filter" href="red-wine.html" data-filter="red">Red Wine<img class="category-filter-outline" src="images/category-active-outline.svg" alt="" aria-hidden="true"></a>
+          <a class="category-filter" href="white-wine.html" data-filter="white">White Wine<img class="category-filter-outline" src="images/white-category-active-outline.svg" alt="" aria-hidden="true"></a>
+          <a class="category-filter" href="rose-wine.html" data-filter="rose">Rosé Wine<img class="category-filter-outline" src="images/rose-category-active-outline.svg" alt="" aria-hidden="true"></a>
         </div>
         <div class="category-row">
-          <a class="category-filter" href="sparkling-wine.html" data-filter="sparkling">Sparkling Wine</a>
-          <a class="category-filter" href="orange-wine.html" data-filter="orange">Orange Wine</a>
+          <a class="category-filter" href="sparkling-wine.html" data-filter="sparkling">Sparkling Wine<img class="category-filter-outline" src="images/sparkling-category-active-outline.svg" alt="" aria-hidden="true"></a>
+          <a class="category-filter" href="orange-wine.html" data-filter="orange">Orange Wine<img class="category-filter-outline" src="images/orange-category-active-outline.svg" alt="" aria-hidden="true"></a>
         </div>
       </div>
     </section>
@@ -59,7 +60,7 @@
           <span aria-hidden="true">+</span>
         </button>
         <span class="product-tooltip" aria-hidden="true">Add To Cart</span>
-        <img class="tooltip-arrow" src="images/tooltip-arrow.svg" alt="" aria-hidden="true">
+        <span class="tooltip-arrow" aria-hidden="true"><img src="images/tooltip-arrow.svg" alt=""></span>
       </article>
 
       <article class="product-card" data-category="red" data-product="Pinot Noir">
@@ -71,7 +72,7 @@
           <span aria-hidden="true">+</span>
         </button>
         <span class="product-tooltip" aria-hidden="true">Add To Cart</span>
-        <img class="tooltip-arrow" src="images/tooltip-arrow.svg" alt="" aria-hidden="true">
+        <span class="tooltip-arrow" aria-hidden="true"><img src="images/tooltip-arrow.svg" alt=""></span>
       </article>
 
       <article class="product-card product-prosecco" data-category="sparkling" data-product="Prosecco">
@@ -85,7 +86,7 @@
           <span aria-hidden="true">+</span>
         </button>
         <span class="product-tooltip" aria-hidden="true">Add To Cart</span>
-        <img class="tooltip-arrow" src="images/tooltip-arrow.svg" alt="" aria-hidden="true">
+        <span class="tooltip-arrow" aria-hidden="true"><img src="images/tooltip-arrow.svg" alt=""></span>
       </article>
 
       <article class="product-card product-cremant" data-category="sparkling" data-product="Crémant">
@@ -97,7 +98,7 @@
           <span aria-hidden="true">+</span>
         </button>
         <span class="product-tooltip" aria-hidden="true">Add To Cart</span>
-        <img class="tooltip-arrow" src="images/tooltip-arrow.svg" alt="" aria-hidden="true">
+        <span class="tooltip-arrow" aria-hidden="true"><img src="images/tooltip-arrow.svg" alt=""></span>
       </article>
 
       <article class="product-card" data-category="rose" data-product="Provence Rosé">
@@ -109,7 +110,7 @@
           <span aria-hidden="true">+</span>
         </button>
         <span class="product-tooltip" aria-hidden="true">Add To Cart</span>
-        <img class="tooltip-arrow" src="images/tooltip-arrow.svg" alt="" aria-hidden="true">
+        <span class="tooltip-arrow" aria-hidden="true"><img src="images/tooltip-arrow.svg" alt=""></span>
       </article>
 
       <article class="product-card" data-category="rose" data-product="Grenache Rosando">
@@ -121,7 +122,7 @@
           <span aria-hidden="true">+</span>
         </button>
         <span class="product-tooltip" aria-hidden="true">Add To Cart</span>
-        <img class="tooltip-arrow" src="images/tooltip-arrow.svg" alt="" aria-hidden="true">
+        <span class="tooltip-arrow" aria-hidden="true"><img src="images/tooltip-arrow.svg" alt=""></span>
       </article>
 
       <article class="product-card" data-category="orange" data-product="Roussanne">
@@ -133,7 +134,7 @@
           <span aria-hidden="true">+</span>
         </button>
         <span class="product-tooltip" aria-hidden="true">Add To Cart</span>
-        <img class="tooltip-arrow" src="images/tooltip-arrow.svg" alt="" aria-hidden="true">
+        <span class="tooltip-arrow" aria-hidden="true"><img src="images/tooltip-arrow.svg" alt=""></span>
       </article>
 
       <article class="product-card" data-category="orange" data-product="Orange Riesling">
@@ -145,7 +146,7 @@
           <span aria-hidden="true">+</span>
         </button>
         <span class="product-tooltip" aria-hidden="true">Add To Cart</span>
-        <img class="tooltip-arrow" src="images/tooltip-arrow.svg" alt="" aria-hidden="true">
+        <span class="tooltip-arrow" aria-hidden="true"><img src="images/tooltip-arrow.svg" alt=""></span>
       </article>
 
       <article class="product-card" data-category="white" data-product="Albariño">
@@ -157,7 +158,7 @@
           <span aria-hidden="true">+</span>
         </button>
         <span class="product-tooltip" aria-hidden="true">Add To Cart</span>
-        <img class="tooltip-arrow" src="images/tooltip-arrow.svg" alt="" aria-hidden="true">
+        <span class="tooltip-arrow" aria-hidden="true"><img src="images/tooltip-arrow.svg" alt=""></span>
       </article>
 
       <article class="product-card" data-category="white" data-product="Sauvignon Blanc">
@@ -169,7 +170,7 @@
           <span aria-hidden="true">+</span>
         </button>
         <span class="product-tooltip" aria-hidden="true">Add To Cart</span>
-        <img class="tooltip-arrow" src="images/tooltip-arrow.svg" alt="" aria-hidden="true">
+        <span class="tooltip-arrow" aria-hidden="true"><img src="images/tooltip-arrow.svg" alt=""></span>
       </article>
     </section>
 
@@ -178,10 +179,6 @@
   <script>
     const categoryFilters = document.querySelectorAll("button.category-filter");
     const productCards = document.querySelectorAll(".product-card");
-    const cartCount = document.querySelector(".cart-count");
-    const cartLink = document.querySelector(".cart-link");
-    const cartStatus = document.querySelector("#cart-status");
-    let itemsInCart = 0;
 
     const applyCategoryFilter = (category) => {
       categoryFilters.forEach((button) => {
@@ -214,16 +211,6 @@
       });
     });
 
-    document.querySelectorAll(".add-button").forEach((button) => {
-      button.addEventListener("click", () => {
-        itemsInCart += 1;
-        cartCount.hidden = false;
-        cartCount.textContent = String(itemsInCart);
-        const itemLabel = itemsInCart === 1 ? "item" : "items";
-        cartLink.setAttribute("aria-label", `Shopping cart, ${itemsInCart} ${itemLabel}`);
-        cartStatus.textContent = `Added ${button.closest(".product-card").dataset.product} to cart.`;
-      });
-    });
   </script>
 </body>
 </html>

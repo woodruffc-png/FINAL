@@ -12,6 +12,7 @@
   <link rel="stylesheet" href="css/shop.css">
   <link rel="stylesheet" href="css/product-detail.css">
   <link rel="stylesheet" href="css/prosecco.css">
+  <script src="js/cart-store.js" defer></script>
 </head>
 <body>
   <main class="stage shop-stage product-detail-stage prosecco-detail-stage">
@@ -64,7 +65,7 @@
         </div>
       </div>
       <img class="product-info-divider" src="images/product-info-divider.svg" alt="">
-      <button class="product-add-button" type="button">Add To Cart</button>
+      <button class="product-add-button" type="button" data-cart-product="prosecco">Add To Cart</button>
       <p class="product-description">This bottle of Prosecco reflects our commitment to thoughtfully curated wines, sustainable practices, and quality craftsmanship. Carefully selected from producers who value responsible winemaking, it offers refreshing bubbles with crisp notes of green apple, pear, and citrus. We take pride in supporting wineries that prioritize sustainability while creating wines full of character and flavor. Whether enjoyed during a celebration or a casual gathering, this Prosecco is a delightful choice for those who appreciate quality wine with a purpose.</p>
     </section>
 
@@ -76,12 +77,7 @@
     const quantityOutput = document.querySelector("#prosecco-quantity");
     const decreaseButton = document.querySelector(".quantity-decrease");
     const increaseButton = document.querySelector(".quantity-increase");
-    const addButton = document.querySelector(".product-add-button");
-    const cartCount = document.querySelector(".cart-count");
-    const cartLink = document.querySelector(".cart-link");
-    const cartStatus = document.querySelector("#prosecco-cart-status");
     let quantity = 1;
-    let itemsInCart = 0;
 
     galleryButtons.forEach((button) => {
       button.addEventListener("click", () => {
@@ -100,14 +96,6 @@
     decreaseButton.addEventListener("click", () => updateQuantity(quantity - 1));
     increaseButton.addEventListener("click", () => updateQuantity(quantity + 1));
 
-    addButton.addEventListener("click", () => {
-      itemsInCart += quantity;
-      cartCount.hidden = false;
-      cartCount.textContent = String(itemsInCart);
-      const itemLabel = itemsInCart === 1 ? "item" : "items";
-      cartLink.setAttribute("aria-label", `Shopping cart, ${itemsInCart} ${itemLabel}`);
-      cartStatus.textContent = `Added ${quantity} ${quantity === 1 ? "bottle" : "bottles"} of Prosecco to cart.`;
-    });
   </script>
 </body>
 </html>

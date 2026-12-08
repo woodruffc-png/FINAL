@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/shop.css">
   <link rel="stylesheet" href="css/product-detail.css">
+  <script src="js/cart-store.js" defer></script>
 </head>
 <body>
   <main class="stage shop-stage product-detail-stage merlot-detail-stage">
@@ -63,7 +64,7 @@
         </div>
       </div>
       <img class="product-info-divider" src="images/product-info-divider.svg" alt="">
-      <button class="product-add-button" type="button">Add To Cart</button>
+      <button class="product-add-button" type="button" data-cart-product="merlot">Add To Cart</button>
       <p class="product-description">This bottle of Merlot represents our passion for quality, tradition, and authentic winemaking. Carefully selected for its smooth texture and rich flavors, it offers notes of dark cherry, ripe plum, and subtle oak. We take pride in providing wines that reflect craftsmanship and character while supporting the appreciation of locally sourced and thoughtfully selected products. Whether enjoyed during a special occasion or a relaxing evening, this Merlot is a wonderful addition to any wine collection.</p>
     </section>
 
@@ -75,12 +76,7 @@
     const quantityOutput = document.querySelector("#quantity-value");
     const decreaseButton = document.querySelector(".quantity-decrease");
     const increaseButton = document.querySelector(".quantity-increase");
-    const addButton = document.querySelector(".product-add-button");
-    const cartCount = document.querySelector(".cart-count");
-    const cartLink = document.querySelector(".cart-link");
-    const cartStatus = document.querySelector("#cart-status");
     let quantity = 1;
-    let itemsInCart = 0;
 
     galleryButtons.forEach((button) => {
       button.addEventListener("click", () => {
@@ -99,14 +95,6 @@
     decreaseButton.addEventListener("click", () => updateQuantity(quantity - 1));
     increaseButton.addEventListener("click", () => updateQuantity(quantity + 1));
 
-    addButton.addEventListener("click", () => {
-      itemsInCart += quantity;
-      cartCount.hidden = false;
-      cartCount.textContent = String(itemsInCart);
-      const itemLabel = itemsInCart === 1 ? "item" : "items";
-      cartLink.setAttribute("aria-label", `Shopping cart, ${itemsInCart} ${itemLabel}`);
-      cartStatus.textContent = `Added ${quantity} ${quantity === 1 ? "bottle" : "bottles"} of Merlot to cart.`;
-    });
   </script>
 </body>
 </html>

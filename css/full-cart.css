@@ -1,5 +1,6 @@
 .full-cart-stage {
-  aspect-ratio: 24 / 25;
+  aspect-ratio: auto;
+  height: var(--cart-stage-height, 104.1667cqw);
 }
 
 .full-cart-stage .site-header {
@@ -9,30 +10,6 @@
 .full-cart-stage .site-nav,
 .full-cart-stage .cart-link {
   top: 37%;
-}
-
-.cart-count-badge {
-  position: absolute;
-  top: 1.9444cqw;
-  right: -0.8333cqw;
-  display: grid;
-  width: 25px;
-  height: 25px;
-  place-items: center;
-}
-
-.cart-count-badge img {
-  position: absolute;
-  top: 0;
-  left: 0;
-  display: block;
-}
-
-.cart-count-badge span {
-  position: relative;
-  color: #fff;
-  font-size: 1.3889cqw;
-  line-height: 1;
 }
 
 .full-cart-title {
@@ -48,20 +25,21 @@
   white-space: nowrap;
 }
 
-.cart-item {
+.cart-items-list {
   position: absolute;
-}
-
-.cart-item-merlot {
   top: 59.9306cqw;
   left: 3.6806cqw;
+  width: 46.3194cqw;
+}
+
+.cart-item {
+  position: relative;
   width: 46.3194cqw;
   height: 12.5694cqw;
 }
 
 .cart-item-prosecco {
-  top: 74.8611cqw;
-  left: 4.6528cqw;
+  margin-left: 0.9722cqw;
   width: 45.3472cqw;
   height: 13.4028cqw;
 }
@@ -177,12 +155,10 @@
 }
 
 .cart-items-divider {
-  position: absolute;
-  top: 73.6111cqw;
-  left: 5.5556cqw;
   display: block;
   width: 44.4444cqw;
   height: auto;
+  margin: 1.1111cqw 0 1.1806cqw 1.875cqw;
 }
 
 .order-summary {
@@ -278,7 +254,7 @@
 
 .delivery-choice {
   position: absolute;
-  top: 1.9444cqw;
+  top: 3cqw;
   display: block;
   width: 10.6944cqw;
   height: 5.9722cqw;
@@ -310,6 +286,15 @@
   overflow: hidden;
   border: 0.2083cqw solid #4d0e2c;
   border-radius: 1.5278cqw;
+}
+
+.delivery-choice input:checked + .delivery-card {
+  background: #4d0e2c;
+  color: #fff;
+}
+
+.delivery-choice input:checked + .delivery-card img {
+  filter: brightness(0) invert(1);
 }
 
 .delivery-card img {
@@ -368,6 +353,7 @@
 @media (max-width: 700px) {
   .full-cart-stage {
     aspect-ratio: auto;
+    height: auto;
     padding-bottom: 36px;
   }
 
@@ -379,15 +365,6 @@
     position: relative;
   }
 
-  .cart-count-badge {
-    top: 4px;
-    right: -2px;
-  }
-
-  .cart-count-badge span {
-    font-size: 14px;
-  }
-
   .full-cart-title {
     position: static;
     margin: 34px 18px 0;
@@ -395,6 +372,14 @@
     letter-spacing: 0.03em;
     text-align: center;
     white-space: normal;
+  }
+
+  .cart-items-list {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 100%;
+    margin-top: 24px;
   }
 
   .cart-item,
@@ -414,11 +399,12 @@
   }
 
   .cart-item-merlot {
-    margin-top: 24px;
+    margin-top: 0;
   }
 
   .cart-item-prosecco {
-    margin-top: 18px;
+    margin-top: 0;
+    margin-left: 0;
   }
 
   .cart-item-image,
@@ -481,9 +467,7 @@
   }
 
   .cart-items-divider {
-    position: static;
     width: calc(100% - 36px);
-    height: auto;
     margin: 14px 18px 0;
   }
 
@@ -538,7 +522,7 @@
   .delivery-options legend {
     position: static;
     grid-column: 1 / -1;
-    margin: 0 6px 2px;
+    margin: 0 6px 8px;
     font-size: 20px;
   }
 
