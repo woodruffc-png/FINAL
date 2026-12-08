@@ -7,11 +7,14 @@
   font-family: "Instrument Serif", Georgia, serif;
   color: #4d0e2c;
   background: #e9e2cf;
+  min-height: 100%;
 }
 
 body {
   margin: 0;
   min-width: 320px;
+  min-height: 100vh;
+  min-height: 100dvh;
   background: #e9e2cf;
 }
 
