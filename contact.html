@@ -8,9 +8,12 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/contact.css">
   <script src="js/cart-store.js" defer></script>
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js" defer></script>
+  <script src="js/contact-map.js" defer></script>
 </head>
 <body class="contact-body">
   <main class="contact-stage">
@@ -57,47 +60,12 @@
       </form>
 
       <section class="studio-map" aria-label="Visit the studio">
-        <div class="map-illustration" role="img" aria-label="Illustrative map of the studio near Market Street and Pine Street">
-          <span class="map-block map-block-1"></span>
-          <span class="map-block map-block-2"></span>
-          <span class="map-block map-block-3"></span>
-          <span class="map-block map-block-4"></span>
-          <span class="map-block map-block-5"></span>
-          <span class="map-block map-block-6"></span>
-          <span class="map-block map-block-7"></span>
-          <span class="map-block map-block-8"></span>
-          <span class="map-block map-block-9"></span>
-          <span class="map-block map-block-10"></span>
-          <span class="map-block map-block-11"></span>
-          <span class="map-block map-block-12"></span>
-          <span class="map-block map-block-13"></span>
-          <span class="map-block map-block-14"></span>
-          <span class="map-block map-block-15"></span>
-          <span class="map-block map-block-16"></span>
-          <span class="map-block map-block-17"></span>
-          <span class="map-block map-block-18"></span>
-
-          <span class="map-street map-vertical-street map-vertical-street-1"></span>
-          <span class="map-street map-vertical-street map-vertical-street-2"></span>
-          <span class="map-street map-vertical-street map-vertical-street-3"></span>
-          <span class="map-street map-vertical-street map-vertical-street-4"></span>
-          <span class="map-street map-vertical-street map-vertical-street-5"></span>
-          <span class="map-street map-vertical-street map-vertical-street-6"></span>
-          <span class="map-street map-cross-street map-cross-street-1"></span>
-          <span class="map-street map-cross-street map-cross-street-2"></span>
-          <span class="map-street map-cross-street map-cross-street-3"></span>
-          <span class="map-avenue-frame"><span></span></span>
-
-          <span class="map-label map-label-market">Market Street</span>
-          <span class="map-label map-label-pine">Pine Street</span>
-          <span class="map-label map-label-park">City park</span>
-          <img class="studio-location-pin" src="images/studio-location-pin.svg" alt="">
-          <span class="studio-location-label">Our studio</span>
-          <span class="map-label map-label-illustrative">Illustrative map</span>
+        <div id="contact-map" role="region" aria-label="Map showing 519 Main Street, Bethlehem, Pennsylvania">
+          <p class="contact-map-status" id="contact-map-status" role="status" aria-live="polite">Loading interactive map…</p>
         </div>
         <div class="studio-details">
           <p>Come say hello</p>
-          <p>San Francisco, California · By appointment</p>
+          <p><a class="studio-directions-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=519%20Main%20Street%2C%20Bethlehem%2C%20PA%2018018" target="_blank" rel="noopener">519 Main Street, Bethlehem, PA 18018</a> · By appointment</p>
         </div>
       </section>
     </section>
