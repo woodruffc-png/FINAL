@@ -1,0 +1,149 @@
+.thank-you-stage {
+  aspect-ratio: 45 / 32;
+  background: #fff;
+}
+
+.thank-you-background {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.thank-you-background img {
+  position: absolute;
+  top: -14.4444cqw;
+  left: 0;
+  display: block;
+  width: 100cqw;
+  height: 100cqw;
+  max-width: none;
+  object-fit: cover;
+}
+
+.thank-you-card {
+  position: absolute;
+  top: 18.8194cqw;
+  left: 21.6667cqw;
+  width: 56.6667cqw;
+  height: 33.4722cqw;
+  border-radius: 2.4306cqw;
+  background: #e9e2cf;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.thank-you-title,
+.thank-you-message {
+  position: absolute;
+  left: 50%;
+  width: 100%;
+  margin: 0;
+  color: #4d0e2c;
+  font-weight: 400;
+  line-height: normal;
+  text-align: center;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+.thank-you-title {
+  top: 6.6667cqw;
+  font-size: 4.4444cqw;
+}
+
+.thank-you-message {
+  top: 14.9306cqw;
+  font-size: 2.7778cqw;
+}
+
+.thank-you-home-link {
+  position: absolute;
+  top: 21.875cqw;
+  left: 50%;
+  display: grid;
+  width: 22.9861cqw;
+  height: 4.4444cqw;
+  place-items: center;
+  border-radius: 2.2222cqw;
+  background: #4d0e2c;
+  color: #fff;
+  font-size: 1.6667cqw;
+  letter-spacing: 0.05cqw;
+  line-height: normal;
+  text-align: center;
+  text-transform: capitalize;
+  transform: translateX(-50%);
+  transition: opacity 160ms ease;
+}
+
+.thank-you-home-link:hover {
+  opacity: 0.82;
+}
+
+.thank-you-home-link:focus-visible {
+  outline: 2px solid #4d0e2c;
+  outline-offset: 4px;
+}
+
+@media (max-width: 700px) {
+  .thank-you-stage {
+    display: grid;
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+    aspect-ratio: auto;
+    padding: 24px 18px;
+    place-items: center;
+  }
+
+  .thank-you-background img {
+    top: 0;
+    left: 50%;
+    width: auto;
+    height: 100%;
+    transform: translateX(-50%);
+  }
+
+  .thank-you-card {
+    position: relative;
+    top: auto;
+    left: auto;
+    display: flex;
+    width: 100%;
+    max-width: 816px;
+    height: auto;
+    min-height: 320px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    padding: 48px 22px;
+    border-radius: 24px;
+  }
+
+  .thank-you-title,
+  .thank-you-message {
+    position: static;
+    width: auto;
+    transform: none;
+    white-space: normal;
+  }
+
+  .thank-you-title {
+    font-size: clamp(36px, 8.5vw, 56px);
+  }
+
+  .thank-you-message {
+    font-size: clamp(26px, 6vw, 36px);
+  }
+
+  .thank-you-home-link {
+    position: static;
+    width: min(331px, 100%);
+    height: 64px;
+    margin-top: 8px;
+    border-radius: 32px;
+    font-size: 24px;
+    letter-spacing: 0.72px;
+    transform: none;
+  }
+}

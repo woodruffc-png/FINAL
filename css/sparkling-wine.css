@@ -1,0 +1,93 @@
+.sparkling-wine-stage .category-active-outline {
+  width: 10.417cqw;
+  transform: translate(-50%, calc(-50% + 0.208cqw));
+}
+
+.sparkling-wine-stage .product-grid {
+  top: 35.139cqw;
+  left: 5.556cqw;
+  width: 44.028cqw;
+  grid-template-columns: repeat(2, 20.903cqw);
+  grid-auto-rows: 40.833cqw;
+  column-gap: 2.222cqw;
+  row-gap: 0;
+}
+
+.sparkling-wine-stage .product-card {
+  height: 40.833cqw;
+}
+
+.sparkling-wine-stage .product-prosecco .product-image {
+  top: 0;
+  left: 0.417cqw;
+  width: 20cqw;
+  height: 34.931cqw;
+}
+
+.sparkling-wine-stage .product-cremant .product-image {
+  top: 0;
+  left: 0.556cqw;
+  width: 20.347cqw;
+  height: 34.861cqw;
+}
+
+.sparkling-wine-stage .product-divider {
+  top: 33.194cqw;
+}
+
+.sparkling-wine-stage .product-details {
+  top: 34.375cqw;
+}
+
+.sparkling-wine-stage .add-button {
+  top: 29.236cqw;
+}
+
+.sparkling-wine-stage .add-button img {
+  inset: auto;
+  top: 3px;
+  left: 0;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 700px) {
+  .sparkling-wine-stage .category-active-outline {
+    width: calc(100% + 20px);
+  }
+
+  .sparkling-wine-stage .product-grid {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 300px;
+    gap: 24px 14px;
+  }
+
+  .sparkling-wine-stage .product-card {
+    height: 300px;
+  }
+
+  .sparkling-wine-stage .product-prosecco .product-image,
+  .sparkling-wine-stage .product-cremant .product-image {
+    top: auto;
+    left: auto;
+    width: 100%;
+    height: 224px;
+  }
+
+  .sparkling-wine-stage .product-divider,
+  .sparkling-wine-stage .product-details {
+    top: auto;
+  }
+
+  .sparkling-wine-stage .add-button {
+    top: 180px;
+  }
+
+  .sparkling-wine-stage .add-button img {
+    top: 0;
+  }
+}

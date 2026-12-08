@@ -1,0 +1,69 @@
+.wine-category-stage {
+  aspect-ratio: 1440 / 1300;
+}
+
+.wine-category-stage .product-grid {
+  top: 33.958cqw;
+  left: 5.556cqw;
+  width: 44.097cqw;
+  grid-template-columns: repeat(2, 20.903cqw);
+  grid-auto-rows: 42.222cqw;
+  column-gap: 2.292cqw;
+  row-gap: 0;
+}
+
+.category-filter-active {
+  position: relative;
+  z-index: 0;
+  text-decoration: none;
+}
+
+.category-filter-active span {
+  position: relative;
+  z-index: 1;
+}
+
+.category-active-outline {
+  position: absolute;
+  z-index: -1;
+  top: 50%;
+  left: 50%;
+  display: block;
+  width: 8.75cqw;
+  height: auto;
+  max-width: none;
+  transform: translate(-50%, -50%);
+}
+
+.category-filter-active:hover {
+  text-decoration: none;
+}
+
+.category-filter[aria-current="page"] {
+  text-decoration: none;
+}
+
+@media (max-width: 700px) {
+  .wine-category-stage {
+    aspect-ratio: auto;
+  }
+
+  .wine-category-stage .product-grid {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 300px;
+    gap: 24px 14px;
+  }
+
+  .wine-category-stage .product-card {
+    width: 100%;
+    height: 300px;
+  }
+
+  .category-active-outline {
+    width: calc(100% + 30px);
+  }
+}

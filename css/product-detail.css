@@ -1,0 +1,380 @@
+.product-detail-stage {
+  aspect-ratio: 1440 / 1300;
+}
+
+.product-detail-stage .shop-top-rule {
+  top: 7.222cqw;
+}
+
+.product-detail-stage .site-nav,
+.product-detail-stage .cart-link {
+  top: 37.1%;
+}
+
+.product-detail-stage .brand-link {
+  top: 0.139cqw;
+}
+
+.product-back {
+  position: absolute;
+  top: 9.653cqw;
+  left: 5.556cqw;
+  font-size: 1.667cqw;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+.product-gallery {
+  position: absolute;
+  top: 13.958cqw;
+  left: 5.556cqw;
+  width: 54.653cqw;
+  height: 64.514cqw;
+}
+
+.product-main-photo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 40.486cqw;
+  overflow: hidden;
+  border-radius: 2.431cqw;
+}
+
+.product-main-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-thumbnails {
+  position: absolute;
+  top: 41.597cqw;
+  left: 0;
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.875cqw;
+}
+
+.product-thumbnail {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 22.917cqw;
+  overflow: hidden;
+  padding: 0;
+  border: 0;
+  border-radius: 2.431cqw;
+  background: #fff;
+  cursor: pointer;
+}
+
+.product-thumbnail:focus-visible {
+  outline: 2px solid #4d0e2c;
+  outline-offset: 3px;
+}
+
+.product-thumbnail img {
+  position: absolute;
+  display: block;
+  max-width: none;
+}
+
+.product-thumbnail-wineglass img {
+  top: -19.28%;
+  left: 0;
+  width: 100%;
+  height: 132%;
+}
+
+.product-thumbnail-bottle img {
+  top: -2.82%;
+  left: -56.68%;
+  width: 213.49%;
+  height: 105.69%;
+}
+
+.product-thumbnail-bag img {
+  top: -7.61%;
+  left: -44.23%;
+  width: 174.15%;
+  height: 110.64%;
+}
+
+.product-info {
+  position: absolute;
+  top: 13.958cqw;
+  left: 63.333cqw;
+  width: 27.639cqw;
+  height: 52.083cqw;
+  color: #4d0e2c;
+}
+
+.product-meta {
+  position: absolute;
+  top: 0;
+  left: 0;
+  margin: 0;
+  font-size: 1.667cqw;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.product-title {
+  position: absolute;
+  top: 2.917cqw;
+  left: 0;
+  margin: 0;
+  font-size: 4.444cqw;
+  font-weight: 400;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.product-purchase-row {
+  position: absolute;
+  top: 9.444cqw;
+  left: 0;
+  display: flex;
+  width: 100%;
+  height: 2.917cqw;
+  align-items: center;
+}
+
+.product-price {
+  margin: 0;
+  font-size: 2.222cqw;
+  line-height: 1.3;
+}
+
+.product-quantity {
+  position: absolute;
+  top: 0.486cqw;
+  left: 7.014cqw;
+  display: grid;
+  width: 5.833cqw;
+  height: 1.944cqw;
+  grid-template-columns: 1.736cqw 1fr 1.736cqw;
+  overflow: hidden;
+  border: 1px solid #4d0e2c;
+  border-radius: 0.417cqw;
+  background: #e9e2cf;
+}
+
+.product-quantity button {
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  background: #4d0e2c;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+}
+
+.product-quantity button:focus-visible,
+.product-add-button:focus-visible {
+  outline: 2px solid #4d0e2c;
+  outline-offset: 3px;
+}
+
+.product-quantity .quantity-decrease {
+  font-size: 2.222cqw !important;
+  line-height: 1 !important;
+}
+
+.product-quantity .quantity-increase {
+  font-size: 1.667cqw !important;
+  line-height: 1 !important;
+}
+
+.product-quantity output {
+  display: grid;
+  place-items: center;
+  font-size: 1.111cqw;
+  line-height: 1;
+}
+
+.product-info-divider {
+  position: absolute;
+  top: 13.819cqw;
+  left: 0;
+  display: block;
+  width: 25.972cqw;
+  height: auto;
+}
+
+.product-add-button {
+  position: absolute;
+  top: 18.056cqw;
+  left: 1.319cqw;
+  display: grid;
+  width: 22.986cqw;
+  height: 4.444cqw;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: #4d0e2c;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 2.222cqw;
+  letter-spacing: 0.067cqw;
+}
+
+.product-description {
+  position: absolute;
+  top: 26.736cqw;
+  left: 0;
+  width: 100%;
+  margin: 0;
+  font-size: 1.736cqw;
+  line-height: 1.3;
+  text-align: justify;
+}
+
+@media (max-width: 700px) {
+  .product-detail-stage {
+    display: block;
+    width: 100%;
+    min-height: 100vh;
+    aspect-ratio: auto;
+    padding: 0 18px 40px;
+    overflow: visible;
+  }
+
+  .product-detail-stage .shop-top-rule {
+    position: static;
+    width: 100%;
+    height: auto;
+  }
+
+  .product-back {
+    position: static;
+    display: inline-block;
+    margin: 4px 0 16px;
+    font-size: 16px;
+  }
+
+  .product-gallery {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 100%;
+    height: auto;
+  }
+
+  .product-main-photo {
+    position: relative;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 787 / 583;
+    border-radius: 22px;
+  }
+
+  .product-thumbnails {
+    position: relative;
+    top: auto;
+    left: auto;
+    gap: 8px;
+    margin-top: 10px;
+  }
+
+  .product-thumbnail {
+    height: auto;
+    aspect-ratio: 244 / 330;
+    border-radius: 14px;
+  }
+
+  .product-info {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 100%;
+    height: auto;
+    margin-top: 28px;
+  }
+
+  .product-meta {
+    position: relative;
+    font-size: 16px;
+    line-height: 1.25;
+    white-space: normal;
+  }
+
+  .product-title {
+    position: relative;
+    top: auto;
+    margin-top: 10px;
+    font-size: clamp(42px, 12cqw, 54px);
+  }
+
+  .product-purchase-row {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 100%;
+    height: auto;
+    justify-content: space-between;
+    margin-top: 8px;
+  }
+
+  .product-price {
+    font-size: 28px;
+  }
+
+  .product-quantity {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 84px;
+    height: 28px;
+    grid-template-columns: 25px 1fr 25px;
+    border-radius: 6px;
+  }
+
+  .product-quantity .quantity-decrease {
+    font-size: 32px !important;
+  }
+
+  .product-quantity .quantity-increase {
+    font-size: 24px !important;
+  }
+
+  .product-quantity output {
+    font-size: 16px;
+  }
+
+  .product-info-divider {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 100%;
+    margin-top: 18px;
+  }
+
+  .product-add-button {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 100%;
+    height: 56px;
+    margin-top: 24px;
+    font-size: 24px;
+    letter-spacing: 0.5px;
+  }
+
+  .product-description {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 100%;
+    margin-top: 28px;
+    font-size: 18px;
+    line-height: 1.4;
+  }
+}

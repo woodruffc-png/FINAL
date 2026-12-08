@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e9e2cf">
+  <title>Prosecco | The Wine Seller</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/shop.css">
+  <link rel="stylesheet" href="css/product-detail.css">
+  <link rel="stylesheet" href="css/prosecco.css">
+</head>
+<body>
+  <main class="stage shop-stage product-detail-stage prosecco-detail-stage">
+    <header class="site-header">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="shop.html" aria-current="page">Shop</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <a class="brand-link" href="index.html" aria-label="The Wine Seller home">
+        <img src="images/wine-seller-logo.png" alt="">
+      </a>
+      <a class="cart-link" href="cart.html" aria-label="Shopping cart, 0 items">
+        <img src="images/icon-cart.svg" alt="">
+        <span class="cart-count" hidden>0</span>
+      </a>
+    </header>
+
+    <img class="shop-top-rule" src="images/shop-divider.svg" alt="">
+
+    <a class="product-back" href="sparkling-wine.html" aria-label="Back to Sparkling Wine">&lt; Back</a>
+
+    <section class="product-gallery" aria-label="Prosecco product photos">
+      <div class="product-main-photo">
+        <img id="prosecco-main-image" src="images/prosecco-gallery-main.png" alt="Prosecco bottle beside a pool">
+      </div>
+      <div class="product-thumbnails" role="group" aria-label="Choose a product photo">
+        <button class="product-thumbnail product-thumbnail-wineglass" type="button" aria-label="View Prosecco by the pool" aria-pressed="false" data-image="images/prosecco-gallery-wineglass.jpg" data-alt="A glass of Prosecco and a towel beside a pool">
+          <img src="images/prosecco-gallery-wineglass.jpg" alt="">
+        </button>
+        <button class="product-thumbnail product-thumbnail-bottle" type="button" aria-label="View Prosecco bottle" aria-pressed="false" data-image="images/prosecco-gallery-bottle.png" data-alt="Prosecco bottle on a light background">
+          <img src="images/prosecco-gallery-bottle.png" alt="">
+        </button>
+        <button class="product-thumbnail product-thumbnail-bag" type="button" aria-label="View The Wine Seller gift bag" aria-pressed="false" data-image="images/product-gallery-bag.png" data-alt="The Wine Seller gift bag">
+          <img src="images/product-gallery-bag.png" alt="">
+        </button>
+      </div>
+    </section>
+
+    <section class="product-info" aria-labelledby="prosecco-title">
+      <p class="product-meta">Sparkling Wine Collection&nbsp; | &nbsp;White&nbsp; | &nbsp;25 fl oz</p>
+      <h1 class="product-title" id="prosecco-title">Prosecco</h1>
+      <div class="product-purchase-row">
+        <p class="product-price">$85.00</p>
+        <div class="product-quantity" aria-label="Quantity">
+          <button class="quantity-decrease" type="button" aria-label="Decrease quantity">-</button>
+          <output id="prosecco-quantity" aria-live="polite">1</output>
+          <button class="quantity-increase" type="button" aria-label="Increase quantity">+</button>
+        </div>
+      </div>
+      <img class="product-info-divider" src="images/product-info-divider.svg" alt="">
+      <button class="product-add-button" type="button">Add To Cart</button>
+      <p class="product-description">This bottle of Prosecco reflects our commitment to thoughtfully curated wines, sustainable practices, and quality craftsmanship. Carefully selected from producers who value responsible winemaking, it offers refreshing bubbles with crisp notes of green apple, pear, and citrus. We take pride in supporting wineries that prioritize sustainability while creating wines full of character and flavor. Whether enjoyed during a celebration or a casual gathering, this Prosecco is a delightful choice for those who appreciate quality wine with a purpose.</p>
+    </section>
+
+    <p class="visually-hidden" id="prosecco-cart-status" aria-live="polite"></p>
+  </main>
+  <script>
+    const mainImage = document.querySelector("#prosecco-main-image");
+    const galleryButtons = document.querySelectorAll(".product-thumbnail");
+    const quantityOutput = document.querySelector("#prosecco-quantity");
+    const decreaseButton = document.querySelector(".quantity-decrease");
+    const increaseButton = document.querySelector(".quantity-increase");
+    const addButton = document.querySelector(".product-add-button");
+    const cartCount = document.querySelector(".cart-count");
+    const cartLink = document.querySelector(".cart-link");
+    const cartStatus = document.querySelector("#prosecco-cart-status");
+    let quantity = 1;
+    let itemsInCart = 0;
+
+    galleryButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        mainImage.src = button.dataset.image;
+        mainImage.alt = button.dataset.alt;
+        galleryButtons.forEach((item) => item.setAttribute("aria-pressed", String(item === button)));
+      });
+    });
+
+    const updateQuantity = (nextQuantity) => {
+      quantity = Math.max(1, nextQuantity);
+      quantityOutput.value = String(quantity);
+      quantityOutput.textContent = String(quantity);
+    };
+
+    decreaseButton.addEventListener("click", () => updateQuantity(quantity - 1));
+    increaseButton.addEventListener("click", () => updateQuantity(quantity + 1));
+
+    addButton.addEventListener("click", () => {
+      itemsInCart += quantity;
+      cartCount.hidden = false;
+      cartCount.textContent = String(itemsInCart);
+      const itemLabel = itemsInCart === 1 ? "item" : "items";
+      cartLink.setAttribute("aria-label", `Shopping cart, ${itemsInCart} ${itemLabel}`);
+      cartStatus.textContent = `Added ${quantity} ${quantity === 1 ? "bottle" : "bottles"} of Prosecco to cart.`;
+    });
+  </script>
+</body>
+</html>

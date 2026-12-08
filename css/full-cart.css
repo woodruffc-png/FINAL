@@ -1,0 +1,588 @@
+.full-cart-stage {
+  aspect-ratio: 24 / 25;
+}
+
+.full-cart-stage .site-header {
+  height: 7.3cqw;
+}
+
+.full-cart-stage .site-nav,
+.full-cart-stage .cart-link {
+  top: 37%;
+}
+
+.cart-count-badge {
+  position: absolute;
+  top: 1.9444cqw;
+  right: -0.8333cqw;
+  display: grid;
+  width: 25px;
+  height: 25px;
+  place-items: center;
+}
+
+.cart-count-badge img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+}
+
+.cart-count-badge span {
+  position: relative;
+  color: #fff;
+  font-size: 1.3889cqw;
+  line-height: 1;
+}
+
+.full-cart-title {
+  position: absolute;
+  top: 50.1389cqw;
+  left: 5.5556cqw;
+  margin: 0;
+  color: #4d0e2c;
+  font-size: 4.4444cqw;
+  font-weight: 400;
+  letter-spacing: 0.1333cqw;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.cart-item {
+  position: absolute;
+}
+
+.cart-item-merlot {
+  top: 59.9306cqw;
+  left: 3.6806cqw;
+  width: 46.3194cqw;
+  height: 12.5694cqw;
+}
+
+.cart-item-prosecco {
+  top: 74.8611cqw;
+  left: 4.6528cqw;
+  width: 45.3472cqw;
+  height: 13.4028cqw;
+}
+
+.cart-item-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+  width: 10.3472cqw;
+  height: 12.5694cqw;
+  object-fit: cover;
+}
+
+.cart-item-prosecco .cart-item-image {
+  width: 8.4722cqw;
+  height: 13.4028cqw;
+}
+
+.cart-item-details {
+  position: absolute;
+  top: 1.5278cqw;
+  left: 10cqw;
+  margin: 0;
+  color: #4d0e2c;
+  font-size: 1.6667cqw;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.cart-item-details p,
+.cart-item-price {
+  margin: 0;
+}
+
+.cart-item-price {
+  position: absolute;
+  top: 8.9583cqw;
+  left: 10cqw;
+  color: #4d0e2c;
+  font-size: 1.6667cqw;
+  line-height: normal;
+}
+
+.cart-item-prosecco .cart-item-details,
+.cart-item-prosecco .cart-item-price {
+  left: 9.0278cqw;
+}
+
+.cart-item-prosecco .quantity-control {
+  left: 36.5972cqw;
+}
+
+.quantity-control {
+  position: absolute;
+  top: 2.1528cqw;
+  left: 37.5694cqw;
+  display: grid;
+  width: 5.8333cqw;
+  height: 1.9444cqw;
+  grid-template-columns: 1.7361cqw minmax(0, 1fr) 1.7361cqw;
+  align-items: center;
+  overflow: hidden;
+  border: 0.0694cqw solid #4d0e2c;
+  border-radius: 0.4167cqw;
+  background: #e9e2cf;
+}
+
+.quantity-control button,
+.quantity-value {
+  display: grid;
+  height: 100%;
+  min-width: 0;
+  padding: 0;
+  place-items: center;
+}
+
+.quantity-control button {
+  border: 0;
+  background: #4d0e2c;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 1.6667cqw;
+  line-height: 1;
+}
+
+.quantity-control .quantity-decrease {
+  border-radius: 0.3472cqw 0 0 0.3472cqw;
+}
+
+.quantity-control .quantity-increase {
+  border-radius: 0 0.3472cqw 0.3472cqw 0;
+}
+
+.quantity-control button:disabled {
+  cursor: default;
+}
+
+.quantity-control button:focus-visible,
+.delivery-choice input:focus-visible + .delivery-card,
+.checkout-button:focus-visible {
+  outline: 2px solid #4d0e2c;
+  outline-offset: 3px;
+}
+
+.quantity-value {
+  background: #e9e2cf;
+  color: #4d0e2c;
+  font-size: 1.1111cqw;
+  line-height: 1;
+  text-align: center;
+}
+
+.cart-items-divider {
+  position: absolute;
+  top: 73.6111cqw;
+  left: 5.5556cqw;
+  display: block;
+  width: 44.4444cqw;
+  height: auto;
+}
+
+.order-summary {
+  position: absolute;
+  top: 50.1389cqw;
+  left: 63.4722cqw;
+  width: 39.0278cqw;
+  height: 42.3611cqw;
+  border-radius: 2.4306cqw;
+  background: #dcd2b5;
+  color: #4d0e2c;
+}
+
+.summary-title {
+  position: absolute;
+  top: 1.5972cqw;
+  left: 0;
+  width: 100%;
+  margin: 0;
+  font-size: 2.7778cqw;
+  font-weight: 400;
+  line-height: normal;
+  text-align: center;
+}
+
+.summary-row {
+  position: absolute;
+  left: 3.4028cqw;
+  display: flex;
+  width: 28.9583cqw;
+  align-items: baseline;
+  justify-content: space-between;
+  margin: 0;
+  font-size: 1.6667cqw;
+  line-height: normal;
+}
+
+.summary-row span {
+  margin: 0;
+}
+
+.summary-subtotal {
+  top: 7.0833cqw;
+}
+
+.summary-shipping {
+  top: 11.25cqw;
+}
+
+.summary-total {
+  top: 15.2083cqw;
+}
+
+.summary-total span:last-child {
+  font-size: 2.5cqw;
+}
+
+.summary-divider {
+  position: absolute;
+  left: 2.6389cqw;
+  display: block;
+  width: 30.9728cqw;
+  height: auto;
+}
+
+.summary-divider-first {
+  top: 10.4167cqw;
+}
+
+.summary-divider-second {
+  top: 14.5833cqw;
+}
+
+.delivery-options {
+  position: absolute;
+  top: 22.1528cqw;
+  left: 3.4028cqw;
+  width: 32cqw;
+  height: 8.3333cqw;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.delivery-options legend {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 0;
+  font-size: 1.6667cqw;
+  line-height: normal;
+}
+
+.delivery-choice {
+  position: absolute;
+  top: 1.9444cqw;
+  display: block;
+  width: 10.6944cqw;
+  height: 5.9722cqw;
+  cursor: pointer;
+}
+
+.delivery-pickup {
+  left: 3.1944cqw;
+}
+
+.delivery-shipping {
+  left: 15.4861cqw;
+}
+
+.delivery-choice input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.delivery-card {
+  position: absolute;
+  inset: 0;
+  display: block;
+  overflow: hidden;
+  border: 0.2083cqw solid #4d0e2c;
+  border-radius: 1.5278cqw;
+}
+
+.delivery-card img {
+  position: absolute;
+  top: 1.0417cqw;
+  left: 50%;
+  display: block;
+  width: 2.4306cqw;
+  height: 1.8056cqw;
+  object-fit: cover;
+  transform: translateX(-50%);
+}
+
+.delivery-shipping .delivery-card img {
+  top: 0.6944cqw;
+  width: 2.7778cqw;
+  height: 2.7778cqw;
+}
+
+.delivery-label {
+  position: absolute;
+  top: 3.0556cqw;
+  left: 0;
+  width: 100%;
+  font-size: 1.3889cqw;
+  line-height: normal;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.delivery-shipping .delivery-label {
+  top: 3.1944cqw;
+}
+
+.checkout-button {
+  position: absolute;
+  top: 33.6111cqw;
+  left: 6.5972cqw;
+  display: grid;
+  width: 23cqw;
+  height: 4.4444cqw;
+  padding: 0;
+  place-items: center;
+  border: 0;
+  border-radius: 2.2222cqw;
+  background: #4d0e2c;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 1.9444cqw;
+  letter-spacing: 0.0583cqw;
+  line-height: normal;
+  text-transform: capitalize;
+}
+
+@media (max-width: 700px) {
+  .full-cart-stage {
+    aspect-ratio: auto;
+    padding-bottom: 36px;
+  }
+
+  .full-cart-stage .site-header {
+    height: 116px;
+  }
+
+  .full-cart-stage .cart-link {
+    position: relative;
+  }
+
+  .cart-count-badge {
+    top: 4px;
+    right: -2px;
+  }
+
+  .cart-count-badge span {
+    font-size: 14px;
+  }
+
+  .full-cart-title {
+    position: static;
+    margin: 34px 18px 0;
+    font-size: clamp(36px, 8.5vw, 54px);
+    letter-spacing: 0.03em;
+    text-align: center;
+    white-space: normal;
+  }
+
+  .cart-item,
+  .cart-item-merlot,
+  .cart-item-prosecco {
+    position: relative;
+    top: auto;
+    left: auto;
+    display: grid;
+    width: auto;
+    height: auto;
+    min-height: 132px;
+    grid-template-columns: 82px minmax(0, 1fr);
+    grid-template-rows: auto auto auto;
+    column-gap: 16px;
+    margin: 0 18px;
+  }
+
+  .cart-item-merlot {
+    margin-top: 24px;
+  }
+
+  .cart-item-prosecco {
+    margin-top: 18px;
+  }
+
+  .cart-item-image,
+  .cart-item-prosecco .cart-item-image {
+    position: static;
+    width: 82px;
+    height: 124px;
+    grid-column: 1;
+    grid-row: 1 / 4;
+    object-fit: cover;
+  }
+
+  .cart-item-details,
+  .cart-item-prosecco .cart-item-details {
+    position: static;
+    grid-column: 2;
+    grid-row: 1;
+    margin: 4px 0 0;
+    font-size: 18px;
+    white-space: normal;
+  }
+
+  .cart-item-price,
+  .cart-item-prosecco .cart-item-price {
+    position: static;
+    grid-column: 2;
+    grid-row: 2;
+    margin-top: 8px;
+    font-size: 18px;
+  }
+
+  .quantity-control {
+    position: static;
+    width: 84px;
+    height: 28px;
+    grid-column: 2;
+    grid-row: 3;
+    grid-template-columns: 25px minmax(0, 1fr) 25px;
+    margin-top: 10px;
+    border-width: 1px;
+    border-radius: 6px;
+  }
+
+  .quantity-control button,
+  .quantity-value {
+    height: 28px;
+    font-size: 18px;
+  }
+
+  .quantity-value {
+    font-size: 14px;
+  }
+
+  .quantity-control .quantity-decrease {
+    border-radius: 6px 0 0 6px;
+  }
+
+  .quantity-control .quantity-increase {
+    border-radius: 0 6px 6px 0;
+  }
+
+  .cart-items-divider {
+    position: static;
+    width: calc(100% - 36px);
+    height: auto;
+    margin: 14px 18px 0;
+  }
+
+  .order-summary {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: calc(100% - 36px);
+    max-width: 562px;
+    height: auto;
+    margin: 36px auto 0;
+    padding: 22px 0 24px;
+    border-radius: 28px;
+  }
+
+  .summary-title {
+    position: static;
+    width: auto;
+    font-size: 32px;
+  }
+
+  .summary-row {
+    position: static;
+    width: auto;
+    margin: 14px 24px 0;
+    font-size: 20px;
+  }
+
+  .summary-divider {
+    position: static;
+    width: calc(100% - 48px);
+    height: auto;
+    margin: 12px 24px 0;
+  }
+
+  .summary-total span:last-child {
+    font-size: 28px;
+  }
+
+  .delivery-options {
+    position: relative;
+    top: auto;
+    left: auto;
+    display: grid;
+    width: auto;
+    height: auto;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin: 18px 18px 0;
+  }
+
+  .delivery-options legend {
+    position: static;
+    grid-column: 1 / -1;
+    margin: 0 6px 2px;
+    font-size: 20px;
+  }
+
+  .delivery-choice,
+  .delivery-pickup,
+  .delivery-shipping {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: auto;
+    height: 76px;
+  }
+
+  .delivery-card {
+    border-width: 2px;
+    border-radius: 16px;
+  }
+
+  .delivery-card img {
+    top: 8px;
+    width: 30px;
+    height: 24px;
+  }
+
+  .delivery-shipping .delivery-card img {
+    top: 5px;
+    width: 34px;
+    height: 34px;
+  }
+
+  .delivery-label,
+  .delivery-shipping .delivery-label {
+    top: 42px;
+    font-size: 15px;
+  }
+
+  .checkout-button {
+    position: static;
+    width: calc(100% - 48px);
+    max-width: 331px;
+    height: 60px;
+    margin: 24px auto 0;
+    border-radius: 30px;
+    font-size: 22px;
+    letter-spacing: 0.03em;
+  }
+}

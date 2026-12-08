@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e9e2cf">
+  <title>Sparkling Wine | The Wine Seller</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/shop.css">
+  <link rel="stylesheet" href="css/wine-category.css">
+  <link rel="stylesheet" href="css/sparkling-wine.css">
+</head>
+<body>
+  <main class="stage shop-stage wine-category-stage sparkling-wine-stage">
+    <header class="site-header">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="shop.html" aria-current="page">Shop</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <a class="brand-link" href="index.html" aria-label="The Wine Seller home">
+        <img src="images/wine-seller-logo.png" alt="">
+      </a>
+      <a class="cart-link" href="cart.html" aria-label="Shopping cart, 0 items">
+        <img src="images/icon-cart.svg" alt="">
+        <span class="cart-count" hidden>0</span>
+      </a>
+    </header>
+
+    <img class="shop-top-rule" src="images/shop-divider.svg" alt="">
+
+    <section class="shop-headline" aria-labelledby="shop-title">
+      <h1 id="shop-title">Shop Our Curated Collection</h1>
+      <p class="shop-prompt">I’m Looking For...</p>
+      <nav class="category-filters" aria-label="Wine categories">
+        <div class="category-row">
+          <a class="category-filter" href="red-wine.html">Red Wine</a>
+          <a class="category-filter" href="white-wine.html">White Wine</a>
+          <a class="category-filter" href="rose-wine.html">Rosé Wine</a>
+        </div>
+        <div class="category-row">
+          <a class="category-filter category-filter-active" href="sparkling-wine.html" aria-current="page">
+            <span>Sparkling Wine</span>
+            <img class="category-active-outline" src="images/sparkling-category-active-outline.svg" alt="">
+          </a>
+          <a class="category-filter" href="orange-wine.html">Orange Wine</a>
+        </div>
+      </nav>
+    </section>
+
+    <section class="product-grid" aria-label="Sparkling wine collection">
+      <article class="product-card product-prosecco" data-product="Prosecco">
+        <a class="product-image-link" href="prosecco.html">
+          <img class="product-image" src="images/product-prosecco.png" alt="Bottle of Prosecco">
+        </a>
+        <img class="product-divider" src="images/sparkling-product-divider.svg" alt="">
+        <h2 class="product-details"><span><a href="prosecco.html">Prosecco</a></span><span>Sparkling Wine Collection</span><span>$85</span></h2>
+        <button class="add-button" type="button" aria-label="Add Prosecco to cart">
+          <img src="images/add-circle.svg" alt="">
+          <span aria-hidden="true">+</span>
+        </button>
+      </article>
+
+      <article class="product-card product-cremant" data-product="Crémant">
+        <img class="product-image" src="images/product-cremant.png" alt="Bottle of Crémant">
+        <img class="product-divider" src="images/sparkling-product-divider.svg" alt="">
+        <h2 class="product-details"><span>Crémant</span><span>Sparkling Wine Collection</span><span>$86</span></h2>
+        <button class="add-button" type="button" aria-label="Add Crémant to cart">
+          <img src="images/add-circle.svg" alt="">
+          <span aria-hidden="true">+</span>
+        </button>
+      </article>
+    </section>
+
+    <p class="visually-hidden" id="cart-status" aria-live="polite"></p>
+  </main>
+  <script>
+    const cartCount = document.querySelector(".cart-count");
+    const cartLink = document.querySelector(".cart-link");
+    const cartStatus = document.querySelector("#cart-status");
+    let itemsInCart = 0;
+
+    document.querySelectorAll(".add-button").forEach((button) => {
+      button.addEventListener("click", () => {
+        itemsInCart += 1;
+        cartCount.hidden = false;
+        cartCount.textContent = String(itemsInCart);
+        const itemLabel = itemsInCart === 1 ? "item" : "items";
+        cartLink.setAttribute("aria-label", `Shopping cart, ${itemsInCart} ${itemLabel}`);
+        cartStatus.textContent = `Added ${button.closest(".product-card").dataset.product} to cart.`;
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+.rose-wine-stage .product-grid {
+  left: 5.278cqw;
+  grid-auto-rows: 42.292cqw;
+}
+
+.rose-wine-stage .product-card {
+  height: 42.292cqw;
+}
+
+.rose-wine-stage .product-divider {
+  top: 34.653cqw;
+}
+
+.rose-wine-stage .product-details {
+  top: 35.833cqw;
+}
+
+.rose-wine-stage .add-button {
+  top: 30.694cqw;
+}
+
+.rose-wine-stage .add-button img {
+  inset: auto;
+  top: 3px;
+  left: 0;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 700px) {
+  .rose-wine-stage .product-grid {
+    grid-auto-rows: 300px;
+  }
+
+  .rose-wine-stage .product-card {
+    height: 300px;
+  }
+
+  .rose-wine-stage .product-divider,
+  .rose-wine-stage .product-details {
+    top: auto;
+  }
+
+  .rose-wine-stage .add-button {
+    top: 180px;
+  }
+
+  .rose-wine-stage .add-button img {
+    top: 0;
+  }
+}

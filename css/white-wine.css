@@ -1,0 +1,38 @@
+.white-wine-stage .product-grid {
+  grid-auto-rows: 42.431cqw;
+}
+
+.white-wine-stage .product-card {
+  height: 42.431cqw;
+}
+
+.white-wine-stage .product-divider {
+  top: 34.792cqw;
+}
+
+.white-wine-stage .product-details {
+  top: 36cqw;
+}
+
+.white-wine-stage .add-button {
+  top: 31.042cqw;
+}
+
+@media (max-width: 700px) {
+  .white-wine-stage .product-grid {
+    grid-auto-rows: 300px;
+  }
+
+  .white-wine-stage .product-card {
+    height: 300px;
+  }
+
+  .white-wine-stage .product-divider,
+  .white-wine-stage .product-details {
+    top: auto;
+  }
+
+  .white-wine-stage .add-button {
+    top: 180px;
+  }
+}

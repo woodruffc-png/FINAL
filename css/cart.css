@@ -1,0 +1,128 @@
+.cart-stage {
+  aspect-ratio: 45 / 32;
+}
+
+.cart-hero {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 44.0972cqw;
+  overflow: hidden;
+}
+
+.cart-hero img {
+  position: absolute;
+  top: -45.73%;
+  left: -1.89%;
+  display: block;
+  width: 107.34%;
+  height: 160.89%;
+  max-width: none;
+}
+
+.cart-divider {
+  position: absolute;
+  top: 44.1667cqw;
+  left: 5.5556cqw;
+  display: block;
+  width: 88.8889cqw;
+  height: auto;
+}
+
+.empty-cart h1 {
+  position: absolute;
+  top: 49.7917cqw;
+  left: 28.125cqw;
+  margin: 0;
+  color: #4d0e2c;
+  font-size: 6.25cqw;
+  font-weight: 400;
+  letter-spacing: 0.1875cqw;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.cart-shop-link {
+  position: absolute;
+  top: 60.2083cqw;
+  left: 42.9861cqw;
+  display: grid;
+  width: 14.7222cqw;
+  height: 4.4444cqw;
+  place-items: center;
+  border-radius: 2.2222cqw;
+  background: #4d0e2c;
+  color: #fff;
+  font-size: 2.2222cqw;
+  letter-spacing: 0.0667cqw;
+  line-height: normal;
+  text-transform: capitalize;
+  transition: opacity 160ms ease;
+}
+
+.cart-shop-link:hover {
+  opacity: 0.82;
+}
+
+.cart-shop-link:focus-visible {
+  outline: 2px solid #4d0e2c;
+  outline-offset: 4px;
+}
+
+.cart-stage .cart-link img {
+  width: 87.62%;
+}
+
+@media (max-width: 700px) {
+  .cart-stage {
+    display: block;
+    width: 100%;
+    min-height: 100vh;
+    aspect-ratio: auto;
+    padding: 0 0 36px;
+  }
+
+  .cart-stage .site-header {
+    margin: 0 18px 14px;
+  }
+
+  .cart-stage .cart-link img {
+    width: 87.62%;
+  }
+
+  .cart-hero {
+    position: relative;
+    top: auto;
+    left: auto;
+    height: 44.0972vw;
+    min-height: 160px;
+  }
+
+  .cart-divider {
+    position: static;
+    width: calc(100% - 36px);
+    height: auto;
+    margin: 0 18px;
+  }
+
+  .empty-cart h1 {
+    position: static;
+    margin: 54px 12px 0;
+    font-size: clamp(36px, 8.5vw, 64px);
+    letter-spacing: 0.03em;
+    text-align: center;
+    white-space: normal;
+  }
+
+  .cart-shop-link {
+    position: static;
+    width: 212px;
+    max-width: calc(100% - 36px);
+    height: 64px;
+    margin: 30px auto 0;
+    border-radius: 32px;
+    font-size: 32px;
+    letter-spacing: 0.96px;
+  }
+}

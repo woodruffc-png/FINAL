@@ -1,0 +1,76 @@
+.orange-wine-stage .product-grid {
+  top: 34.931cqw;
+  grid-auto-rows: 42.292cqw;
+}
+
+.orange-wine-stage .category-row {
+  gap: 3.264cqw;
+}
+
+.orange-wine-stage .category-row:first-child {
+  transform: translateX(-0.417cqw);
+}
+
+.orange-wine-stage .category-row:nth-child(2) {
+  transform: translateX(-0.917cqw);
+}
+
+.orange-wine-stage .product-card {
+  height: 42.292cqw;
+}
+
+.orange-wine-stage .category-active-outline {
+  width: 8.958cqw;
+}
+
+.orange-wine-stage .product-divider {
+  top: 34.583cqw;
+}
+
+.orange-wine-stage .product-details {
+  top: 35.833cqw;
+}
+
+.orange-wine-stage .add-button {
+  top: 30.694cqw;
+}
+
+.orange-wine-stage .add-button img {
+  inset: auto;
+  top: 3px;
+  left: 0;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 700px) {
+  .orange-wine-stage .category-row {
+    gap: 20px;
+    transform: none;
+  }
+
+  .orange-wine-stage .category-active-outline {
+    width: calc(100% + 30px);
+  }
+
+  .orange-wine-stage .product-grid {
+    grid-auto-rows: 300px;
+  }
+
+  .orange-wine-stage .product-card {
+    height: 300px;
+  }
+
+  .orange-wine-stage .product-divider,
+  .orange-wine-stage .product-details {
+    top: auto;
+  }
+
+  .orange-wine-stage .add-button {
+    top: 180px;
+  }
+
+  .orange-wine-stage .add-button img {
+    top: 0;
+  }
+}

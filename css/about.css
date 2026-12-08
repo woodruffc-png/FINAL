@@ -1,0 +1,260 @@
+html {
+  background: #fff;
+}
+
+.about-body {
+  min-width: 320px;
+  background: #fff;
+}
+
+.about-stage {
+  container-type: inline-size;
+  position: relative;
+  width: min(100%, 1440px);
+  aspect-ratio: 45 / 32;
+  margin: 0 auto;
+  overflow: hidden;
+  background: #fff;
+  isolation: isolate;
+}
+
+.about-background {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.about-photo,
+.about-color {
+  position: absolute;
+  filter: blur(0.139cqw);
+}
+
+.about-photo {
+  overflow: hidden;
+}
+
+.about-photo img {
+  position: absolute;
+  display: block;
+  max-width: none;
+}
+
+.about-photo-left {
+  top: -0.347cqw;
+  left: -0.417cqw;
+  width: 25.764cqw;
+  height: 39.861cqw;
+}
+
+.about-photo-left img {
+  top: -14.72%;
+  left: -17.36%;
+  width: 123.84%;
+  height: 119.67%;
+}
+
+.about-photo-bottom-left {
+  top: 46.042cqw;
+  left: 25.208cqw;
+  width: 25.417cqw;
+  height: 25.417cqw;
+}
+
+.about-photo-bottom-left img {
+  top: 8.37%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.about-photo-top-right {
+  top: -0.347cqw;
+  left: 67.639cqw;
+  width: 32.708cqw;
+  height: 20.556cqw;
+}
+
+.about-photo-top-right img {
+  top: -12.9%;
+  left: -5.8%;
+  width: 111.63%;
+  height: 125.56%;
+}
+
+.about-photo-bottom-right {
+  top: 38.056cqw;
+  left: 74.097cqw;
+  width: 26.25cqw;
+  height: 33.403cqw;
+}
+
+.about-photo-bottom-right img {
+  top: -11.41%;
+  left: -17.4%;
+  width: 144.47%;
+  height: 116.62%;
+}
+
+.about-color-red {
+  top: -0.347cqw;
+  left: 25cqw;
+  width: 42.639cqw;
+  height: 20.139cqw;
+  background: #c15047;
+}
+
+.about-color-yellow {
+  top: 20.208cqw;
+  left: 74.444cqw;
+  width: 25.903cqw;
+  height: 18.889cqw;
+  background: #e4bf72;
+}
+
+.about-color-green {
+  top: 39.167cqw;
+  left: -0.417cqw;
+  width: 25.764cqw;
+  height: 32.292cqw;
+  background: #838b41;
+}
+
+.about-color-orange {
+  top: 51.806cqw;
+  left: 50cqw;
+  width: 24.097cqw;
+  height: 19.653cqw;
+  background: #b05527;
+}
+
+.about-header {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  pointer-events: none;
+}
+
+.about-header nav {
+  position: absolute;
+  top: 2.361cqw;
+  left: 5.556cqw;
+  font-size: 1.667cqw;
+  line-height: 1;
+  pointer-events: auto;
+}
+
+.about-cart {
+  position: absolute;
+  top: 2.361cqw;
+  right: 5.556cqw;
+  display: grid;
+  width: 2.43cqw;
+  height: 2.36cqw;
+  place-items: center;
+  pointer-events: auto;
+}
+
+.about-cart img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.about-card {
+  position: absolute;
+  z-index: 1;
+  top: 18.819cqw;
+  left: 21.528cqw;
+  width: 56.875cqw;
+  height: 33.472cqw;
+  border-radius: 2.43cqw;
+  background: #e9e2cf;
+  box-shadow: 0 0.278cqw 0.694cqw rgb(0 0 0 / 25%);
+  color: #4d0e2c;
+}
+
+.about-card h1 {
+  position: absolute;
+  top: 11.2%;
+  left: 50%;
+  margin: 0;
+  font-size: 2.778cqw;
+  font-weight: 400;
+  line-height: 1;
+  text-align: center;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+.about-card p {
+  position: absolute;
+  top: 27.39%;
+  left: 9.89%;
+  width: 80.34%;
+  height: 61.2%;
+  margin: 0;
+  font-size: 1.875cqw;
+  line-height: normal;
+  text-align: justify;
+}
+
+@media (max-width: 700px) {
+  .about-stage {
+    min-height: 100vh;
+    aspect-ratio: auto;
+    padding: 0 20px 48px;
+  }
+
+  .about-background {
+    transform: scale(1.5);
+    transform-origin: top left;
+  }
+
+  .about-photo,
+  .about-color {
+    filter: blur(0.5px);
+  }
+
+  .about-header nav {
+    top: 20px;
+    left: 20px;
+    font-size: 19px;
+  }
+
+  .about-cart {
+    top: 16px;
+    right: 20px;
+    width: 26px;
+    height: 26px;
+  }
+
+  .about-card {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 100%;
+    height: auto;
+    margin: 150px auto 0;
+    padding: 30px 24px;
+    border-radius: 24px;
+  }
+
+  .about-card h1 {
+    position: static;
+    margin-bottom: 20px;
+    font-size: 32px;
+    transform: none;
+  }
+
+  .about-card p {
+    position: static;
+    width: auto;
+    height: auto;
+    font-size: 18px;
+    line-height: 1.4;
+    text-align: left;
+  }
+}
