@@ -52,6 +52,33 @@
   pointer-events: auto;
 }
 
+.contact-phone-link {
+  position: absolute;
+  top: 63.3333cqw;
+  left: 67.1528cqw;
+  display: flex;
+  width: 15.9028cqw;
+  height: 2.5cqw;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3472cqw;
+  border: 1px solid #4d0e2c;
+  border-radius: 0.4167cqw;
+  background: #fff;
+  color: #4d0e2c;
+  font-size: 1.3889cqw;
+  letter-spacing: 0.0417cqw;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.contact-phone-link img {
+  display: block;
+  width: 1.25cqw;
+  height: 1.25cqw;
+  flex: none;
+}
+
 .contact-panel {
   position: absolute;
   top: 4.375cqw;
@@ -160,7 +187,8 @@
 
 .contact-field input:focus-visible,
 .contact-message-field textarea:focus-visible,
-.contact-submit-area button:focus-visible {
+.contact-submit-area button:focus-visible,
+.contact-phone-link:focus-visible {
   outline: 2px solid #4d0e2c;
   outline-offset: 3px;
 }
@@ -410,6 +438,24 @@
     margin: 18px auto 0;
     padding: 24px 18px;
     border-radius: 16px;
+  }
+
+  .contact-phone-link {
+    position: static;
+    width: 229px;
+    max-width: calc(100% - 32px);
+    min-height: 44px;
+    height: auto;
+    gap: 5px;
+    margin: 18px auto 0;
+    border-radius: 6px;
+    font-size: 20px;
+    letter-spacing: 0.6px;
+  }
+
+  .contact-phone-link img {
+    width: 18px;
+    height: 18px;
   }
 
   .contact-intro h1,
