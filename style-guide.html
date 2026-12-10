@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e9e2cf">
+  <title>Style Guide | The Wine Seller</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style-guide.css">
+</head>
+<body>
+  <header class="guide-header">
+    <a class="guide-brand" href="index.html" aria-label="The Wine Seller home">
+      <img src="images/wine-seller-logo.png" alt="">
+      <span>The Wine Seller</span>
+    </a>
+    <nav class="guide-nav" aria-label="Style guide sections">
+      <a href="#foundations">Foundations</a>
+      <a href="#typography">Typography</a>
+      <a href="#components">Components</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="guide-hero" aria-labelledby="guide-title">
+      <p class="eyebrow">Digital Brand Guidelines · 2026</p>
+      <h1 id="guide-title">The Wine Seller<br>Style Guide</h1>
+      <p class="hero-copy">A warm, understated visual system built around burgundy, cream, and editorial typography.</p>
+    </section>
+
+    <div class="guide-layout">
+      <aside class="guide-toc" aria-label="Table of contents">
+        <p>On this page</p>
+        <a href="#foundations">01 Foundations</a>
+        <a href="#typography">02 Typography</a>
+        <a href="#components">03 Components</a>
+      </aside>
+
+      <div class="guide-content">
+        <section class="guide-section" id="foundations" aria-labelledby="foundations-title">
+          <div class="section-heading">
+            <span>01</span>
+            <h2 id="foundations-title">Foundations</h2>
+          </div>
+
+          <h3>Brand color</h3>
+          <div class="swatch-grid">
+            <article class="swatch swatch-burgundy">
+              <div class="swatch-color"></div>
+              <h4>Burgundy</h4>
+              <p>#4D0E2C</p>
+              <p>Primary text · Buttons</p>
+            </article>
+            <article class="swatch swatch-cream">
+              <div class="swatch-color"></div>
+              <h4>Cream</h4>
+              <p>#E9E2CF</p>
+              <p>Primary background</p>
+            </article>
+            <article class="swatch swatch-gold">
+              <div class="swatch-color"></div>
+              <h4>Harvest Gold</h4>
+              <p>#E4BF72</p>
+              <p>Brand panels</p>
+            </article>
+            <article class="swatch swatch-ochre">
+              <div class="swatch-color"></div>
+              <h4>Ochre</h4>
+              <p>#DFB153</p>
+              <p>Card and panel accents</p>
+            </article>
+            <article class="swatch swatch-red">
+              <div class="swatch-color"></div>
+              <h4>Cellar Red</h4>
+              <p>#C15047</p>
+              <p>Editorial accents</p>
+            </article>
+            <article class="swatch swatch-olive">
+              <div class="swatch-color"></div>
+              <h4>Olive</h4>
+              <p>#838B41</p>
+              <p>Nature accents</p>
+            </article>
+          </div>
+
+          <div class="foundation-grid">
+            <div>
+              <h3>Logo</h3>
+              <div class="logo-specimen">
+                <img src="images/wine-seller-logo.png" alt="The Wine Seller logo">
+                <p>Use the full-color mark on cream or gold backgrounds. Preserve clear space equal to the height of the wine bottle label.</p>
+              </div>
+            </div>
+            <div>
+              <h3>Spacing</h3>
+              <div class="spacing-demo" aria-label="Spacing scale: 8, 16, 24, 32, and 48 pixels">
+                <span style="--size: 8px"><b>8</b></span>
+                <span style="--size: 16px"><b>16</b></span>
+                <span style="--size: 24px"><b>24</b></span>
+                <span style="--size: 32px"><b>32</b></span>
+                <span style="--size: 48px"><b>48</b></span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="guide-section" id="typography" aria-labelledby="typography-title">
+          <div class="section-heading">
+            <span>02</span>
+            <h2 id="typography-title">Typography</h2>
+          </div>
+
+          <div class="type-specimen">
+            <p class="type-name">Instrument Serif · Regular</p>
+            <p class="type-display">Aa Bb Cc</p>
+            <p class="alphabet">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789 &amp; %</p>
+          </div>
+
+          <div class="type-scale">
+            <article>
+              <p class="type-label">Display / 72px</p>
+              <p class="scale-display">Curated wines</p>
+            </article>
+            <article>
+              <p class="type-label">Heading 1 / 48px</p>
+              <p class="scale-h1">Shop Our Curated Collection</p>
+            </article>
+            <article>
+              <p class="type-label">Heading 2 / 32px</p>
+              <p class="scale-h2">Store Hours</p>
+            </article>
+            <article>
+              <p class="type-label">Body / 18px</p>
+              <p class="scale-body">Local, sustainable, and authentic wines chosen with care for every table.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="guide-section" id="components" aria-labelledby="components-title">
+          <div class="section-heading">
+            <span>03</span>
+            <h2 id="components-title">Components</h2>
+          </div>
+
+          <div class="component-block">
+            <h3>Buttons</h3>
+            <div class="button-row">
+              <button class="demo-button demo-button-primary" type="button">Shop Now</button>
+              <button class="demo-button demo-button-outline" type="button">View Details</button>
+              <button class="demo-button demo-button-light" type="button">Add To Cart</button>
+            </div>
+          </div>
+
+          <div class="component-block">
+            <h3>Navigation</h3>
+            <nav class="demo-nav" aria-label="Example navigation">
+              <a href="#components" aria-current="page">Home</a>
+              <a href="#components">About</a>
+              <a href="#components">Shop</a>
+              <a href="#components">Contact</a>
+              <a class="demo-cart" href="#components" aria-label="Cart">
+                <img src="images/icon-cart.svg" alt="">
+              </a>
+            </nav>
+          </div>
+
+          <div class="component-block">
+            <h3>Category links</h3>
+            <div class="category-demo">
+              <a href="#components">Red Wine<span><img src="images/category-active-outline.svg" alt=""></span></a>
+              <a href="#components">White Wine<span><img src="images/white-category-active-outline.svg" alt=""></span></a>
+              <a href="#components">Sparkling Wine<span><img src="images/sparkling-category-active-outline.svg" alt=""></span></a>
+            </div>
+          </div>
+
+          <div class="component-block">
+            <h3>Product card</h3>
+            <article class="demo-card">
+              <div class="demo-card-image">
+                <img src="images/product-merlot.png" alt="Bottle of Merlot">
+                <button type="button" aria-label="Add Merlot to cart">+</button>
+              </div>
+              <img class="demo-card-rule" src="images/product-divider.svg" alt="">
+              <h4>Merlot</h4>
+              <p>Red Wine Collection</p>
+              <p>$89</p>
+            </article>
+          </div>
+
+          <div class="component-block">
+            <h3>Form fields</h3>
+            <form class="demo-form" onsubmit="return false;">
+              <label>
+                Name
+                <input type="text" value="Alex Morgan">
+              </label>
+              <label>
+                Email
+                <input type="email" placeholder="you@example.com">
+              </label>
+              <label>
+                Message
+                <textarea placeholder="Write a message"></textarea>
+              </label>
+            </form>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
